@@ -6,8 +6,10 @@
 
 > **Phạm vi thực hiện.** Hệ thống hiện thực hóa bài toán **phát hiện đối tượng (object detection)**
 > kết hợp **phân loại** 5 nhóm rác: mỗi vật thể được khoanh bằng hộp giới hạn (bounding box) và gán nhãn lớp.
-> Phần **phân đoạn (segmentation)** theo mặt nạ điểm ảnh chưa được cài đặt trong phiên bản này,
-> được nêu ở mục [Hạn chế và hướng phát triển](#7-hạn-chế-và-hướng-phát-triển).
+> Mô hình phân đoạn có giám sát chưa được huấn luyện vì dữ liệu chỉ có nhãn hộp. Thay vào đó,
+> `src/segment.py` tạo mặt nạ bán tự động từ hộp YOLO bằng GrabCut (`python -m src.segment`);
+> mặt nạ chưa có nhãn chuẩn để đo IoU nên chỉ dùng để minh họa. Xem thêm mục
+> [Hạn chế và hướng phát triển](#7-hạn-chế-và-hướng-phát-triển).
 
 ---
 

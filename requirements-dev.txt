@@ -1,0 +1,3 @@
+-r requirements.txt
+# TestClient dùng httpx, tách khỏi dependencies production.
+httpx

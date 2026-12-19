@@ -1,0 +1,16 @@
+﻿ultralytics
+fastapi
+uvicorn[standard]
+python-multipart
+jinja2
+roboflow
+opencv-python
+imageio-ffmpeg
+pillow
+matplotlib
+seaborn
+pandas
+numpy
+pyyaml
+tqdm
+gradio
